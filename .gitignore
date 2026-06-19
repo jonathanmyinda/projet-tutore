@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+desktop_app/database/database.db
+desktop_app/exports/*
+!desktop_app/exports/.gitkeep
+desktop_app/reports/invoices/*
+!desktop_app/reports/invoices/.gitkeep
+
